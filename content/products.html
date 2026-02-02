@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - My Cafeteria</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../javascript/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ My Cafeteria</h1>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="menu.html">Menu</a>
+            <a href="products.html">Produits</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Connexion</a>
+        </nav>
+    </header>
+
+    <main class="products-page">
+
+        <section class="products-hero">
+            <h2>🛍️ Notre Boutique</h2>
+            <p>Découvrez nos produits exclusifs à emporter</p>
+            <div class="cart-summary">
+                <button class="cart-button">
+                    🛒 Panier <span class="cart-count">0</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="products-filters">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Tous</button>
+                <button class="filter-btn" data-category="coffee">☕ Café</button>
+                <button class="filter-btn" data-category="pastry">🥐 Viennoiseries</button>
+                <button class="filter-btn" data-category="snacks">🥪 Snacks</button>
+                <button class="filter-btn" data-category="merchandise">🎁 Merchandising</button>
+            </div>
+        </section>
+
+        <section class="products-grid-section">
+
+            <div class="products-grid">
+
+                <div class="product-card" data-category="coffee">
+                    <div class="product-badge best">Best Seller</div>
+                    <div class="product-image">
+                        <img src="../images/cafe.jpg" alt="Café Espresso">
+                    </div>
+                    <div class="product-info">
+                        <h3>Espresso Premium</h3>
+                        <p class="product-description">Café 100% arabica, torréfaction artisanale</p>
+                        <div class="product-footer">
+                            <span class="product-price">250 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="coffee">
+                    <div class="product-image">
+                        <img src="../images/cappuccino.jpg" alt="Cappuccino">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cappuccino</h3>
+                        <p class="product-description">Espresso onctueux avec mousse de lait</p>
+                        <div class="product-footer">
+                            <span class="product-price">300 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="coffee">
+                    <div class="product-badge new">Nouveau</div>
+                    <div class="product-image">
+                        <img src="../images/latte.jpg" alt="Latte">
+                    </div>
+                    <div class="product-info">
+                        <h3>Café Latte</h3>
+                        <p class="product-description">Douceur du lait et intensité du café</p>
+                        <div class="product-footer">
+                            <span class="product-price">320 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="coffee">
+                    <div class="product-image">
+                        <img src="../images/chocolat.jpg" alt="Chocolat chaud">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolat Chaud</h3>
+                        <p class="product-description">Chocolat belge, crémeux et réconfortant</p>
+                        <div class="product-footer">
+                            <span class="product-price">280 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <div class="product-badge best">Best Seller</div>
+                    <div class="product-image">
+                        <img src="../images/croissant.jpg" alt="Croissant">
+                    </div>
+                    <div class="product-info">
+                        <h3>Croissant au Beurre</h3>
+                        <p class="product-description">Feuilleté croustillant, fait maison</p>
+                        <div class="product-footer">
+                            <span class="product-price">120 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="../images/sand.jpg" alt="Pain au chocolat">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pain au Chocolat</h3>
+                        <p class="product-description">Chocolat noir de qualité supérieure</p>
+                        <div class="product-footer">
+                            <span class="product-price">130 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="../images/crois.jpg" alt="Donut">
+                    </div>
+                    <div class="product-info">
+                        <h3>Donut Glacé</h3>
+                        <p class="product-description">Moelleux et coloré, plusieurs parfums</p>
+                        <div class="product-footer">
+                            <span class="product-price">150 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="../images/sand.jpg" alt="Sandwich">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sandwich Club</h3>
+                        <p class="product-description">Poulet, crudités, sauce maison</p>
+                        <div class="product-footer">
+                            <span class="product-price">450 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="../images/crois.jpg" alt="Pizza">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pizza Slice</h3>
+                        <p class="product-description">Part de pizza margherita ou fromages</p>
+                        <div class="product-footer">
+                            <span class="product-price">350 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-badge new">Nouveau</div>
+                    <div class="product-image">
+                        <img src="../images/croissant.jpg" alt="Burger">
+                    </div>
+                    <div class="product-info">
+                        <h3>Burger Cafeteria</h3>
+                        <p class="product-description">Steak, fromage, sauce spéciale</p>
+                        <div class="product-footer">
+                            <span class="product-price">550 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="merchandise">
+                    <div class="product-badge new">Nouveau</div>
+                    <div class="product-image">
+                        <img src="../images/cafe.jpg" alt="Mug My Cafeteria">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mug My Cafeteria</h3>
+                        <p class="product-description">Tasse en céramique, logo exclusif</p>
+                        <div class="product-footer">
+                            <span class="product-price">800 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="merchandise">
+                    <div class="product-image">
+                        <img src="../images/cafe.jpg" alt="T-shirt">
+                    </div>
+                    <div class="product-info">
+                        <h3>T-shirt My Cafeteria</h3>
+                        <p class="product-description">Coton bio, design moderne</p>
+                        <div class="product-footer">
+                            <span class="product-price">1500 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="merchandise">
+                    <div class="product-image">
+                        <img src="../images/cafe.jpg" alt="Grains de café">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grains de Café Premium</h3>
+                        <p class="product-description">Sachet 250g, origine Éthiopie</p>
+                        <div class="product-footer">
+                            <span class="product-price">1200 DA</span>
+                            <button class="add-to-cart-btn">
+                                <span>Ajouter</span>
+                                <span class="cart-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="products-info">
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-icon">🚚</div>
+                    <h4>Livraison rapide</h4>
+                    <p>Commandez et récupérez en 15 minutes</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">💳</div>
+                    <h4>Paiement sécurisé</h4>
+                    <p>CB, espèces, paiement mobile</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">✨</div>
+                    <h4>Qualité garantie</h4>
+                    <p>Produits frais préparés quotidiennement</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Cafeteria</p>
+    </footer>
+
+</body>
+
+</html>

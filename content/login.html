@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - My Cafeteria</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../javascript/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ My Cafeteria</h1>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="menu.html">Menu</a>
+            <a href="products.html">Produits</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Connexion</a>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-container">
+
+            <div class="auth-box" id="loginBox">
+                <div class="auth-header">
+                    <h2>🔐 Connexion</h2>
+                    <p>Bienvenue ! Connectez-vous à votre compte</p>
+                </div>
+
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">
+                            <span class="icon">📧</span>
+                            Email
+                        </label>
+                        <input type="email" id="loginEmail" placeholder="votre@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">
+                            <span class="icon">🔒</span>
+                            Mot de passe
+                        </label>
+                        <input type="password" id="loginPassword" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Se souvenir de moi</span>
+                        </label>
+                        <a href="#" class="forgot-link">Mot de passe oublié ?</a>
+                    </div>
+
+                    <button type="submit" class="auth-button">
+                        Se connecter
+                    </button>
+
+                    <div class="auth-divider">
+                        <span>OU</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button type="button" class="social-button google">
+                            <span class="social-icon">G</span>
+                            Continuer avec Google
+                        </button>
+                        <button type="button" class="social-button facebook">
+                            <span class="social-icon">f</span>
+                            Continuer avec Facebook
+                        </button>
+                    </div>
+
+                    <div class="auth-switch">
+                        <p>Pas encore de compte ?
+                            <a href="#" id="showRegister">Créer un compte</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <div class="auth-box hidden" id="registerBox">
+                <div class="auth-header">
+                    <h2>📝 Inscription</h2>
+                    <p>Créez votre compte My Cafeteria</p>
+                </div>
+
+                <form class="auth-form" id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">
+                                <span class="icon">👤</span>
+                                Prénom
+                            </label>
+                            <input type="text" id="firstName" placeholder="Prénom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">
+                                <span class="icon">👤</span>
+                                Nom
+                            </label>
+                            <input type="text" id="lastName" placeholder="Nom" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerEmail">
+                            <span class="icon">📧</span>
+                            Email
+                        </label>
+                        <input type="email" id="registerEmail" placeholder="votre@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPhone">
+                            <span class="icon">📱</span>
+                            Téléphone
+                        </label>
+                        <input type="tel" id="registerPhone" placeholder="0550 00 00 00">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword">
+                            <span class="icon">🔒</span>
+                            Mot de passe
+                        </label>
+                        <input type="password" id="registerPassword" placeholder="••••••••" required>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">
+                            <span class="icon">🔒</span>
+                            Confirmer le mot de passe
+                        </label>
+                        <input type="password" id="confirmPassword" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="acceptTerms" required>
+                            <span>J'accepte les <a href="#">conditions d'utilisation</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="auth-button">
+                        Créer mon compte
+                    </button>
+
+                    <div class="auth-switch">
+                        <p>Déjà un compte ?
+                            <a href="#" id="showLogin">Se connecter</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <section class="auth-benefits">
+            <h3>🎁 Pourquoi créer un compte ?</h3>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Réservation rapide</h4>
+                    <p>Réservez votre table en un clic</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h4>Offres exclusives</h4>
+                    <p>Accédez à des promotions réservées</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📜</div>
+                    <h4>Historique</h4>
+                    <p>Consultez vos commandes passées</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⭐</div>
+                    <h4>Programme fidélité</h4>
+                    <p>Gagnez des points à chaque visite</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Cafeteria</p>
+    </footer>
+
+</body>
+
+</html>

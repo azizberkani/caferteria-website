@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - My Cafeteria</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../javascript/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ My Cafeteria</h1>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="menu.html">Menu</a>
+            <a href="products.html">Produits</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Connexion</a>
+        </nav>
+    </header>
+
+    <main class="reservation-page">
+
+        <section class="reservation-hero">
+            <h2>📅 Réserver une Table</h2>
+            <p>Garantissez votre place dans notre cafétéria</p>
+        </section>
+
+        <section class="reservation-form-section">
+
+            <div class="reservation-container">
+
+                <div class="reservation-form-wrapper">
+                    <form class="reservation-form" id="reservationForm">
+
+                        <h3>Informations de réservation</h3>
+
+                        <div class="form-section">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="resFirstName">
+                                        <span class="label-icon">👤</span>
+                                        Prénom *
+                                    </label>
+                                    <input type="text" id="resFirstName" placeholder="Prénom" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="resLastName">
+                                        <span class="label-icon">👤</span>
+                                        Nom *
+                                    </label>
+                                    <input type="text" id="resLastName" placeholder="Nom" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="resEmail">
+                                        <span class="label-icon">📧</span>
+                                        Email *
+                                    </label>
+                                    <input type="email" id="resEmail" placeholder="votre@email.com" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="resPhone">
+                                        <span class="label-icon">📱</span>
+                                        Téléphone *
+                                    </label>
+                                    <input type="tel" id="resPhone" placeholder="0550 00 00 00" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="resDate">
+                                        <span class="label-icon">📅</span>
+                                        Date *
+                                    </label>
+                                    <input type="date" id="resDate" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="resTime">
+                                        <span class="label-icon">🕐</span>
+                                        Heure *
+                                    </label>
+                                    <select id="resTime" required>
+                                        <option value="">Sélectionner une heure</option>
+                                        <option value="08:00">08:00</option>
+                                        <option value="08:30">08:30</option>
+                                        <option value="09:00">09:00</option>
+                                        <option value="09:30">09:30</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="10:30">10:30</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="11:30">11:30</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="15:30">15:30</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="16:30">16:30</option>
+                                        <option value="17:00">17:00</option>
+                                        <option value="17:30">17:30</option>
+                                        <option value="18:00">18:00</option>
+                                        <option value="18:30">18:30</option>
+                                        <option value="19:00">19:00</option>
+                                        <option value="19:30">19:30</option>
+                                        <option value="20:00">20:00</option>
+                                        <option value="20:30">20:30</option>
+                                        <option value="21:00">21:00</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="resGuests">
+                                        <span class="label-icon">👥</span>
+                                        Nombre de personnes *
+                                    </label>
+                                    <select id="resGuests" required>
+                                        <option value="">Sélectionner</option>
+                                        <option value="1">1 personne</option>
+                                        <option value="2">2 personnes</option>
+                                        <option value="3">3 personnes</option>
+                                        <option value="4">4 personnes</option>
+                                        <option value="5">5 personnes</option>
+                                        <option value="6">6 personnes</option>
+                                        <option value="7">7 personnes</option>
+                                        <option value="8">8 personnes</option>
+                                        <option value="9+">9+ personnes</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="resOccasion">
+                                        <span class="label-icon">🎉</span>
+                                        Occasion
+                                    </label>
+                                    <select id="resOccasion">
+                                        <option value="">Sélectionner (optionnel)</option>
+                                        <option value="business">Réunion professionnelle</option>
+                                        <option value="birthday">Anniversaire</option>
+                                        <option value="date">Rendez-vous</option>
+                                        <option value="family">Famille</option>
+                                        <option value="friends">Entre amis</option>
+                                        <option value="other">Autre</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <div class="form-group">
+                                <label for="resPreferences">
+                                    <span class="label-icon">💬</span>
+                                    Demandes spéciales
+                                </label>
+                                <textarea id="resPreferences" rows="4"
+                                    placeholder="Allergies, préférences de table, besoins spéciaux..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <label class="section-label">
+                                <span class="label-icon">🪑</span>
+                                Préférence de table
+                            </label>
+                            <div class="table-options">
+                                <label class="radio-card">
+                                    <input type="radio" name="tableType" value="window">
+                                    <span class="radio-content">
+                                        <span class="radio-icon">🪟</span>
+                                        <span class="radio-text">Près de la fenêtre</span>
+                                    </span>
+                                </label>
+
+                                <label class="radio-card">
+                                    <input type="radio" name="tableType" value="quiet">
+                                    <span class="radio-content">
+                                        <span class="radio-icon">🤫</span>
+                                        <span class="radio-text">Zone calme</span>
+                                    </span>
+                                </label>
+
+                                <label class="radio-card">
+                                    <input type="radio" name="tableType" value="terrace">
+                                    <span class="radio-content">
+                                        <span class="radio-icon">☀️</span>
+                                        <span class="radio-text">Terrasse</span>
+                                    </span>
+                                </label>
+
+                                <label class="radio-card">
+                                    <input type="radio" name="tableType" value="any" checked>
+                                    <span class="radio-content">
+                                        <span class="radio-icon">✨</span>
+                                        <span class="radio-text">Indifférent</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="reservation-submit-btn">
+                            <span class="btn-icon">✓</span>
+                            Confirmer la réservation
+                        </button>
+
+                        <p class="form-note">
+                            * Champs obligatoires. Vous recevrez une confirmation par email.
+                        </p>
+
+                    </form>
+                </div>
+
+                <div class="reservation-info">
+
+                    <div class="info-box">
+                        <h3>📋 Informations importantes</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-icon">⏰</span>
+                                <div>
+                                    <strong>Durée de réservation</strong>
+                                    <p>2 heures maximum par table</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-icon">🔔</span>
+                                <div>
+                                    <strong>Confirmation</strong>
+                                    <p>Vous recevrez un email de confirmation immédiatement</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-icon">⚠️</span>
+                                <div>
+                                    <strong>Annulation</strong>
+                                    <p>Gratuite jusqu'à 2h avant l'heure prévue</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-icon">👥</span>
+                                <div>
+                                    <strong>Groupes importants</strong>
+                                    <p>Pour 9+ personnes, contactez-nous directement</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box availability">
+                        <h3>📊 Disponibilité en temps réel</h3>
+                        <div class="availability-chart">
+                            <div class="availability-row">
+                                <span class="time-slot">Matin (8h-12h)</span>
+                                <div class="availability-bar">
+                                    <div class="availability-fill" style="width: 35%;"></div>
+                                </div>
+                                <span class="availability-status good">Disponible</span>
+                            </div>
+                            <div class="availability-row">
+                                <span class="time-slot">Midi (12h-15h)</span>
+                                <div class="availability-bar">
+                                    <div class="availability-fill busy" style="width: 85%;"></div>
+                                </div>
+                                <span class="availability-status busy">Complet</span>
+                            </div>
+                            <div class="availability-row">
+                                <span class="time-slot">Soir (15h-22h)</span>
+                                <div class="availability-bar">
+                                    <div class="availability-fill" style="width: 60%;"></div>
+                                </div>
+                                <span class="availability-status medium">Places limitées</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box contact-box">
+                        <h3>📞 Besoin d'aide ?</h3>
+                        <p>Notre équipe est disponible pour vous assister</p>
+                        <a href="contact.html" class="contact-link-btn">
+                            Nous contacter
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="reservation-benefits">
+            <h3>✨ Pourquoi réserver ?</h3>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon-large">⚡</div>
+                    <h4>Gain de temps</h4>
+                    <p>Pas d'attente, votre table est prête à votre arrivée</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon-large">🎯</div>
+                    <h4>Garantie de place</h4>
+                    <p>Surtout pendant les heures de pointe</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon-large">🎁</div>
+                    <h4>Offres spéciales</h4>
+                    <p>Accédez à des promotions réservées aux clients qui réservent</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Cafeteria</p>
+    </footer>
+
+</body>
+
+</html>
